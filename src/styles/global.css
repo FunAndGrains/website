@@ -1,0 +1,120 @@
+@import "tailwindcss";
+@theme {
+    --font-heading: "Clash Grotesk", system-ui, sans-serif;
+    --font-body: "Satoshi", system-ui, sans-serif;
+
+    /* UTOPIA Scales - MIN 640px / MAX 1280px / 1.2 Minor Third > 1.25 Major Third / 18px > 20px Font Size */
+    
+    --text-fl-xs: clamp(0.7813rem, 0.7625rem + 0.0469vw, 0.8rem);
+    --text-fl-sm: clamp(0.9375rem, 0.875rem + 0.1563vw, 1rem);
+    --text-fl-base: clamp(1.125rem, 1rem + 0.3125vw, 1.25rem);
+    --text-fl-lg: clamp(1.35rem, 1.1375rem + 0.5313vw, 1.5625rem);
+    --text-fl-xl: clamp(1.62rem, 1.2869rem + 0.8328vw, 1.9531rem);
+    --text-fl-2xl: clamp(1.944rem, 1.4466rem + 1.2435vw, 2.4414rem);
+    --text-fl-3xl: clamp(2.3328rem, 1.6138rem + 1.7974vw, 3.0518rem);
+    --text-fl-4xl: clamp(2.7994rem, 1.784rem + 2.5383vw, 3.8147rem);
+
+    --spacing-fl-xs: clamp(0.875rem, 0.8125rem + 0.1563vw, 0.9375rem);
+    --spacing-fl-sm: clamp(1.125rem, 1rem + 0.3125vw, 1.25rem);
+    --spacing-fl-base: clamp(1.6875rem, 1.5rem + 0.4688vw, 1.875rem);
+    --spacing-fl-lg: clamp(2.25rem, 2rem + 0.625vw, 2.5rem);
+    --spacing-fl-xl: clamp(3.375rem, 3rem + 0.9375vw, 3.75rem);
+    --spacing-fl-2xl: clamp(4.5rem, 4rem + 1.25vw, 5rem);
+    --spacing-fl-3xl: clamp(5.625rem, 5rem + 1.5625vw, 6.25rem);
+    --spacing-fl-4xl: clamp(6.75rem, 6rem + 1.875vw, 7.5rem);
+
+    --color-apple-50: oklch(98.2% 0.018 148.86);
+    --color-apple-100: oklch(95.316% 0.04176 149.77);
+    --color-apple-200: oklch(90.732% 0.07953 149.03);
+    --color-apple-300: oklch(84.449% 0.14329 147.48);
+    --color-apple-400: oklch(75.665% 0.20006 144.74);
+    --color-apple-500: oklch(67.881% 0.20782 142.61);
+    --color-apple-600: oklch(59.165% 0.18506 142.25);
+    --color-apple-700: oklch(50.049% 0.14729 143.1);
+    --color-apple-800: oklch(43.032% 0.11453 144.36);
+    --color-apple-900: oklch(38.416% 0.09276 145.57);
+    --color-apple-950: oklch(26.6% 0.065 145.97);
+
+    --color-ripe-lemon-50: oklch(98.7% 0.026 102.87);
+    --color-ripe-lemon-100: oklch(96.319% 0.07251 103.85);
+    --color-ripe-lemon-200: oklch(92.537% 0.13202 102.2);
+    --color-ripe-lemon-300: oklch(87.556% 0.18653 98.769);
+    --color-ripe-lemon-400: oklch(82.745% 0.19549 91.779);
+    --color-ripe-lemon-500: oklch(77.44% 0.1828 86.015);
+    --color-ripe-lemon-600: oklch(66.459% 0.1608 75.494);
+    --color-ripe-lemon-700: oklch(54.138% 0.13694 67.1);
+    --color-ripe-lemon-800: oklch(46.759% 0.11529 62.565);
+    --color-ripe-lemon-900: oklch(41.679% 0.09565 58.366);
+    --color-ripe-lemon-950: oklch(28.6% 0.066 54.471);
+}
+
+@layer base {
+    h1 {
+        font-size: var(--text-fl-4xl);
+        line-height: 1;
+    }
+    h2 {
+        font-size: var(--text-fl-3xl);
+        line-height: 1.1;
+    }
+    h3 {
+        font-size: var(--text-fl-2xl);
+        line-height: 1.15;
+    }
+    h4 {
+        font-size: var(--text-fl-xl);
+        line-height: 1.2;
+    }
+    h5 {
+        font-size: var(--text-fl-lg);
+        line-height: 1.25;
+    }
+    h6 {
+        font-size: var(--text-fl-base);
+        line-height: 1.3;
+    }
+    h1, h2, h3, h4, h5, h6 {
+        font-family: var(--font-heading);
+        font-weight: var(--font-weight-semibold);
+    }
+    body {
+        font-family: var(--font-body);
+        font-weight: var(--font-weight-normal);
+        font-size: var(--text-fl-base);
+        line-height: 1.5;
+    }
+
+}
+
+/* Satoshi */
+@font-face {
+	font-family: 'Satoshi';
+	src:  url('/fonts/Satoshi-Variable.woff2') format('woff2'),
+        url('/fonts/Satoshi-Variable.woff') format('woff'),
+        url('/fonts/Satoshi-Variable.ttf') format('truetype');
+    font-weight: 300 900;
+    font-style: normal;
+    font-display: swap;
+}
+
+/* Satoshi Italic */
+@font-face {
+	font-family: 'Satoshi';
+	src:  url('/fonts/Satoshi-VariableItalic.woff2') format('woff2'),
+        url('/fonts/Satoshi-VariableItalic.woff') format('woff'),
+        url('/fonts/Satoshi-VariableItalic.ttf') format('truetype');
+    font-weight: 300 900;
+    font-style: italic;
+    font-display: swap;
+}
+
+/* Clash Grotesk */
+@font-face {
+	font-family: 'Clash Grotesk';
+	src:  url('/fonts/ClashGrotesk-Variable.woff2') format('woff2'),
+        url('/fonts/ClashGrotesk-Variable.woff') format('woff'),
+        url('/fonts/ClashGrotesk-Variable.ttf') format('truetype');
+    font-weight: 200 700;
+    font-style: normal;
+    font-display: swap;
+}

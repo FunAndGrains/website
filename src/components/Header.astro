@@ -1,0 +1,13 @@
+---
+import { siteData, mainMenu } from "@/utils/global";
+---
+<header class="bg-ripe-lemon-300 p-fl-base border-neutral-950 border-b-4">
+    <nav class="flex flex-row flex-wrap justify-between mx-auto container">
+        <a href="/" class="font-heading font-semibold">{siteData.website}</a>
+        <ul class="flex flex-row flex-wrap items-center gap-fl-base">
+            {mainMenu?.map((item) => (
+            <li><a href={item.href || "/"}>{item.label || "Unknown"}</a></li>
+            ))}
+        </ul>
+    </nav>
+</header>
